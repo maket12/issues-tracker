@@ -1,1 +1,3 @@
 .env
+*.exe
+frontend/node_modules/

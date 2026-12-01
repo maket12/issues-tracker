@@ -1,0 +1,99 @@
+.card {
+  max-width: 720px;
+  margin: 24px auto;
+  border: 2px solid #222;
+  border-radius: 6px;
+  background: #fff;
+  padding: 18px 22px;
+}
+
+.header {
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #d1d5db;
+  font-size: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 10px 14px;
+  align-items: center;
+}
+
+.label {
+  font-weight: 500;
+}
+
+.input,
+.select {
+  padding: 6px 8px;
+  border: 1px solid #4b5563;
+  border-radius: 4px;
+  font-size: 14px;
+  max-width: 100%;
+}
+
+.readonly {
+  padding: 6px 8px;
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  color: #374151;
+}
+
+.section {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #d1d5db;
+}
+
+.sectionTitle {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.errorBox {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 2px solid #b91c1c;
+  background: #fef2f2;
+  color: #991b1b;
+  font-size: 14px;
+}
+
+.fieldError {
+  color: #b91c1c;
+  font-size: 12px;
+  grid-column: 2;
+  margin-top: -6px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 2px solid #d1d5db;
+}
+
+.btn {
+  padding: 7px 16px;
+  border: 1.5px solid #222;
+  border-radius: 8px;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.primaryBtn {
+  padding: 7px 16px;
+  border: 1.5px solid #1d4ed8;
+  border-radius: 8px;
+  background: #dbeafe;
+  color: #1e3a8a;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
